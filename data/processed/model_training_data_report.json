@@ -1,0 +1,78 @@
+{
+  "source": "Cleaned_Dataset.csv",
+  "original_rows": 349,
+  "exact_duplicate_rows_removed": 49,
+  "rows_after_exact_deduplication": 300,
+  "ambiguous_feature_groups_removed": 45,
+  "ambiguous_rows_removed": 101,
+  "rows_after_ambiguity_removal": 199,
+  "support_thresholds": [
+    {
+      "minimum_samples_per_class": 1,
+      "classes": 85,
+      "records": 199
+    },
+    {
+      "minimum_samples_per_class": 2,
+      "classes": 33,
+      "records": 147
+    },
+    {
+      "minimum_samples_per_class": 3,
+      "classes": 23,
+      "records": 127
+    },
+    {
+      "minimum_samples_per_class": 5,
+      "classes": 12,
+      "records": 85
+    }
+  ],
+  "selected_minimum_class_support": 5,
+  "model_training_rows": 85,
+  "model_training_classes": [
+    "Asthma",
+    "Bronchitis",
+    "Common Cold",
+    "Diabetes",
+    "Eczema",
+    "Gastroenteritis",
+    "Hypertension",
+    "Influenza",
+    "Osteoarthritis",
+    "Osteoporosis",
+    "Pneumonia",
+    "Stroke"
+  ],
+  "model_training_class_counts": {
+    "Asthma": 12,
+    "Bronchitis": 7,
+    "Common Cold": 5,
+    "Diabetes": 8,
+    "Eczema": 5,
+    "Gastroenteritis": 6,
+    "Hypertension": 9,
+    "Influenza": 6,
+    "Osteoarthritis": 5,
+    "Osteoporosis": 10,
+    "Pneumonia": 6,
+    "Stroke": 6
+  },
+  "features": [
+    "fever",
+    "cough",
+    "fatigue",
+    "difficulty_breathing",
+    "age",
+    "gender",
+    "blood_pressure",
+    "cholesterol_level"
+  ],
+  "excluded_features": {
+    "risk_level": "Disease-derived label annotation (target leakage).",
+    "outcome_variable": "Undocumented Positive/Negative outcome; unavailable at prediction time.",
+    "age_scaled": "Dataset-wide precomputed duplicate of age.",
+    "bp_scaled": "Dataset-wide precomputed duplicate of blood_pressure.",
+    "chol_scaled": "Dataset-wide precomputed duplicate of cholesterol_level."
+  }
+}

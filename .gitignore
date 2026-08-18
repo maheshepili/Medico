@@ -1,0 +1,6 @@
+.venv/
+.pipeline_runtime/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
