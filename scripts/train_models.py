@@ -1,3 +1,66 @@
+from __future__ import annotations
+
+from pathlib import Path
+import sys
+
+import pandas as pd
+
+from sklearn.linear_model import LogisticRegression
+from sklearn.ensemble import (
+    RandomForestClassifier,
+    GradientBoostingClassifier,
+)
+
+
+# ============================================================
+# PROJECT ROOT
+# ============================================================
+
+ROOT = Path(__file__).resolve().parents[1]
+
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+
+# ============================================================
+# PHASE 1C PIPELINE
+# ============================================================
+
+from src.training_pipeline import (
+    build_pipeline,
+    load_processed_data,
+    split_features_target,
+)
+
+
+# ============================================================
+# DATASET
+# ============================================================
+
+DATA_PATH = ROOT / "data" / "processed" / "model_training_data.csv"
+
+
+# ============================================================
+# MODEL CANDIDATES
+# ============================================================
+
+MODELS = {
+    "logistic_regression": LogisticRegression(
+        max_iter=2000,
+        random_state=42,
+    ),
+
+    "random_forest": RandomForestClassifier(
+        n_estimators=300,
+        random_state=42,
+    ),
+
+    "gradient_boosting": GradientBoostingClassifier(
+        random_state=42,
+    ),
+}
+
+
 # ============================================================
 # TRAIN MODELS
 # ============================================================
